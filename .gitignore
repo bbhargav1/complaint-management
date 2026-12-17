@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Environment variables (never commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Next.js build output
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Logs & uploads
+*.log
+npm-debug.log*
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Coverage & test artifacts
+coverage/
+.vitest/
+*.tsbuildinfo
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
